@@ -464,7 +464,7 @@ Some decisions can't be settled by the source data, so they are made explicitly,
 
 ---
 
-## Roadmap
+## Future Improvements
 
 - [ ] **Streaming.** Spark Structured Streaming over a replay of order events, with checkpointing, for near-real-time monitoring alongside the batch warehouse.
 - [ ] **Incremental batch loads.** Snapshot diffing, stable surrogate keys, SCD Type 2 merges, appends for transaction facts and partition rewrites for the accumulating snapshot.
